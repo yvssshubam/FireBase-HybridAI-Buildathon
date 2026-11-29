@@ -15,7 +15,7 @@ ksp = "2.3.13"
 googleServices = "4.6.0"
 # Compose BOM 2026.08.00 = Compose 1.12.0 / Material3 1.4.0. The Nov '26 BOM (2026.11.01) needs compileSdk 37.1,
 # which AGP 9.2 doesn't support.
-composeBom = "2026.08.00"
+composeBom = "2026.11.01"
 activityCompose = "1.13.0"
 lifecycle = "2.11.0"
 browser = "1.10.0"
