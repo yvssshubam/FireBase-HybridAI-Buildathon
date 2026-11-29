@@ -11,7 +11,7 @@ junit = "4.13.2"
 agp = "9.2.1"
 # KSP2 versions are no longer tied to the Kotlin version; 2.3.10+ fixes Kotlin 2.4 module names and AGP 9 built-in Kotlin.
 # TODO(verify): first Gradle sync confirms KSP 2.3.13 + KGP 2.4.20 + AGP 9.2.1 built-in Kotlin resolve together.
-ksp = "2.3.13"
+ksp = "2.3.14"
 googleServices = "4.6.0"
 # Compose BOM 2026.08.00 = Compose 1.12.0 / Material3 1.4.0. The Nov '26 BOM (2026.11.01) needs compileSdk 37.1,
 # which AGP 9.2 doesn't support.
