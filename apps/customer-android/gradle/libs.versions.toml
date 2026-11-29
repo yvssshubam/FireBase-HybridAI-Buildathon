@@ -19,7 +19,7 @@ composeBom = "2026.08.00"
 activityCompose = "1.13.0"
 lifecycle = "2.11.0"
 browser = "1.10.0"
-camerax = "1.6.2"
+camerax = "1.7.0"
 coroutines = "1.11.0"
 # BoM 35.2.0 (Nov 11, 2026). The AI Logic libraries below are pinned on their own: firebase-ai-ondevice and the KSP
 # processor are not in the BoM, and the hybrid docs (updated 2026-11-18) pin these exact versions.
